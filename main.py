@@ -175,9 +175,11 @@ def main():
     ax_inset.set_yscale("log")         
     ax_inset.grid(True, linestyle=":", alpha=0.5)
     ax_inset.tick_params(axis='both', which='major', labelsize=8)
-    ax_inset.set_title("Dettaglio picco $", fontsize=9)
+    ax_inset.set_title("Dettaglio picco ", fontsize=9)
     
-    ax_inset.axis('off')
+    for spine in ax_inset.spines.values():
+        spine.set_visible(False)
+
     fig_angoli.suptitle("Confronto distribuzioni angolari dello scattering", fontsize=14, fontweight='bold')
 
     handles, labels = ax_completo.get_legend_handles_labels()
@@ -193,4 +195,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main()  
