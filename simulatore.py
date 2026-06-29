@@ -30,7 +30,7 @@ def richiedi_input_e_simula():
        `PERIODIC_TABLE` per i simboli inseriti.
     4. Conversione dinamica del raggio atomico da picometri a metri (moltiplicando per 1e-12) 
        da utilizzare come parametro R_max per il calcolo del parametro d'impatto b.
-    5. Istanziazione automatica di tutti gli oggetti dell'apparato (`Collimator`, `Foil`, `Detector`) 
+    5. Generazione automatica di tutti gli oggetti dell'apparato (`Collimator`, `Foil`, `Detector`) 
        e incapsulamento nel dizionario `setup`.
     6. Assegnazione di un'etichetta testuale personalizzata per identificare i set di dati nei grafici.
 

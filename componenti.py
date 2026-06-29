@@ -157,9 +157,9 @@ class Foil:
         3. Campiona uniformemente sull'area d'interazione circolare (di raggio R_max) il parametro
            d'impatto 'b' (distanza minima teorica di approccio al singolo nucleo).
         4. Calcola l'angolo di deflessione polare 'theta' tramite la formula analitica di Rutherford 
-           derivata dalla forza di Coulomb, e un angolo azimutale 'phi' casuale isotropo.
+           , e un angolo azimutale 'phi' casuale isotropo.
         5. Ruota il vettore direzione uscente nel sistema di riferimento globale del laboratorio 
-           tramite matrici di trasformazione sferica se la particella incidente era fuori asse.
+           se la particella incidente era fuori asse.
 
         Args:
             positions (np.ndarray): Matrice (N, 3) delle posizioni (x, y, z) pre-interazione [m].
